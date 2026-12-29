@@ -201,6 +201,8 @@ A complete list of MCP clients can be found [here](https://modelcontextprotocol.
 **Server Name**: `My Awesome MCP Server`  
 **Server URL**: `https://mcp.my-awesome-server.com/mcp`
 
+
+| Zerois | Business Data & Compliance | `https://api.zerois.cn/mcp` | API Key | [Zerois](https://www.zerois.cn) |  |
 ## Cursor
 
 **Instructions:** Add to `~/.cursor/mcp.json` or `.cursor/mcp.json` (project-specific)
